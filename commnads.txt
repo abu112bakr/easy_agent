@@ -1,0 +1,25 @@
+source .venv/bin/activate    # activate
+deactivate                   # deactivate
+pip install <package>        # installs INTO .venv only (when active)
+pip list                     # see what's installed in current env
+pip install -U ddgs
+pip install python-dotenv
+
+abu.hasnath@gigatechltd.com
+aungkon.malakar@gigatechltd.com
+aungkonmalakar@gmail.com
+abdullah.rahat@gigatechltd.com
+send an email to Hasnath bhai, his address abu.hasnath@gigatechltd.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+send an email to Hasnath bhai, his address abu.bakar.hasnath@g.bracu.ac.bd , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+send an email to Rahat bhai, his address abdullah.rahat@gigatechltd.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+send an email to Rahat bhai, his address rahatabdullah879@gmail.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+send an email to Peter bhai, his address peterdurjoy@gmail.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+send an email to Nayem bhai, his address nayeem@gigatechltd.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+
+send an email to Aungkon bhai, his address  abdullah.rahat@gigatechltd.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+send an email to Aungkon bhai, his address  aungkonmalakar@gmail.com , email subject: how are you, email body: ask about health and wish a good health. End with Best Regards, Hasnath
+
+can you log into the API
+can you show all tasks
+
+

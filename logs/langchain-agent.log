@@ -1,0 +1,3 @@
+2026-04-01 11:58:36.437 | ERROR    | __main__:<module>:70 - Agent error: model 'qwen3.5:9b' not found (status code: 404)
+2026-04-01 12:02:05.741 | INFO     | utils.CallbackHelper:on_tool_start:17 - clock({'timezone': 'UTC', 'format_24h': True})
+2026-04-01 12:02:05.747 | INFO     | utils.CallbackHelper:on_tool_end:21 - content='Date: 2026-04-01\nTime: 06:02:05\nTimezone: UTC\nDay: Wednesday' name='clock' tool_call_id='6822ae9e-d33d-4291-a000-18bf6ece94aa'
