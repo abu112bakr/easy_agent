@@ -191,4 +191,4 @@ MIT License — feel free to use, modify, and build on this project.
 
 ---
 
-> Built with ❤️ using LangChain, Ollama, and a commitment to keeping AI local, fast, and accessible.
+> Built with ❤️ using LangChain, Ollama, and a commitment to keeping AI local, fast, and accessible..
